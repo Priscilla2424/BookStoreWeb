@@ -1,0 +1,140 @@
+.category-page {
+  padding: 0 1rem 2rem;
+}
+.category-page.container {
+  padding-top: 0 !important;
+}
+
+.category-hero {
+  background: #fff4f1;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin: 0.5rem 0 1rem;
+  position: relative;
+}
+.category-title h1 {
+  font-size: 2rem;
+  margin: 0;
+  color: #2b2b2b;
+  text-align: left;
+}
+.category-title h2 {
+  font-size: 2rem;
+  margin: 0.2rem 0 0;
+  color: #2b2b2b;
+  font-weight: 600;
+  text-align: left;
+}
+
+.subcategory-nav ul {
+  list-style: none;
+  padding: 0.5rem 0 0;
+  margin: 0.5rem 0 0;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.subcategory-nav a,
+.subcategory-nav a:visited {
+  font-size: 0.95rem;
+  color: #111;
+  text-decoration: none;
+}
+.subcategory-nav a.is-active {
+  color: var(--primary-color, #f28705);
+}
+
+.book-list > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(650px, 1fr));
+  gap: 1.25rem;
+}
+
+.book-row {
+  display: grid;
+  grid-template-columns: 140px 1fr auto;
+  align-items: center;
+  gap: 1rem 1.25rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  padding: 0.75rem 1rem;
+}
+
+.book-row .cover {
+  position: relative;
+  display: inline-block;
+  width: fit-content;
+}
+.book-row img {
+  display: block;
+  height: 200px;
+  width: auto;
+  /* object-fit: cover; */
+  border-radius: 8px;
+}
+
+.look-inside {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  background: #6b2df5;
+  color: #fff;
+  font-size: 0.9rem;
+  padding: 0.4rem 0;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.book-row .meta {
+  text-align: left;
+}
+
+.book-row .meta .title {
+  margin: 0 0 0.25rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #222;
+}
+.book-row .meta .author {
+  margin: 0 0 0.25rem;
+  color: #555;
+  font-size: 1rem;
+}
+.book-row .meta .price {
+  margin: 0;
+  color: darkred;
+  font-weight: 700;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 800;
+  line-height: 1;
+  transition: filter 0.15s ease, transform 0.05s ease;
+  white-space: nowrap;
+}
+.btn:hover {
+  filter: brightness(1.05);
+}
+.btn:active {
+  transform: translateY(1px);
+}
+a.btn-primary,
+a.btn-primary:visited {
+  background: var(--primary-highlight-color);
+  color: #fff !important;
+}
+
+@media (min-width: 900px) {
+  .book-list {
+    gap: 1.5rem;
+  }
+  .book-row {
+    padding: 1rem 1.25rem;
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "categories": [
+    {
+      "categoryId": 1001,
+      "name": "Biography"
+    },
+    {
+      "categoryId": 1002,
+      "name": "History"
+    },
+    {
+      "categoryId": 1003,
+      "name": "Romance"
+    },
+    {
+      "categoryId": 1004,
+      "name": "Fantasy"
+    },
+    {
+      "categoryId": 1005,
+      "name": "BestSeller"
+    }
+  ],
+  "books": [
+    {
+      "bookId": 1001,
+      "title": "A Sheepdog Named Oscar",
+      "author": "Dara Waldron",
+      "price": 22.95,
+      "isPublic": true,
+      "categoryId": 1001
+    },
+    {
+      "bookId": 1002,
+      "title": "We Did OK, Kid",
+      "author": "Anthony Hopkins",
+      "price": 35.0,
+      "isPublic": false,
+      "categoryId": 1001
+    },
+    {
+      "bookId": 1003,
+      "title": "107 Days",
+      "author": "Kamala Harris",
+      "price": 27.0,
+      "isPublic": true,
+      "categoryId": 1001
+    },
+    {
+      "bookId": 1004,
+      "title": "Confronting Evil",
+      "author": "Bill O'Reilly, Josh Hammer",
+      "price": 22.4,
+      "isPublic": false,
+      "categoryId": 1001
+    },
+    {
+      "bookId": 2001,
+      "title": "Dark Renaissance",
+      "author": "Stephen Greenblatt",
+      "price": 31.99,
+      "isPublic": false,
+      "categoryId": 1002
+    },
+    {
+      "bookId": 2002,
+      "title": "A Marriage at Sea",
+      "author": "Sophie Elmhirst",
+      "price": 25.0,
+      "isPublic": false,
+      "categoryId": 1002
+    },
+    {
+      "bookId": 2003,
+      "title": "Human History on Drugs",
+      "author": "Sam Kelly",
+      "price": 16.5,
+      "isPublic": true,
+      "categoryId": 1002
+    },
+    {
+      "bookId": 2004,
+      "title": "Behind the Badge",
+      "author": "Johnny Joey Jones",
+      "price": 29.99,
+      "isPublic": true,
+      "categoryId": 1002
+    },
+    {
+      "bookId": 3001,
+      "title": "Can't Get Enough",
+      "author": "Kennedy Ryan",
+      "price": 14.99,
+      "isPublic": true,
+      "categoryId": 1003
+    },
+    {
+      "bookId": 3002,
+      "title": "Releasing 10",
+      "author": "Chloe Walsh",
+      "price": 11.99,
+      "isPublic": true,
+      "categoryId": 1003
+    },
+    {
+      "bookId": 3003,
+      "title": "Accomplice to the Villain",
+      "author": "Hannah Nicole Maehrer",
+      "price": 14.99,
+      "isPublic": false,
+      "categoryId": 1003
+    },
+    {
+      "bookId": 3004,
+      "title": "Quicksilver",
+      "author": "Callie Hart",
+      "price": 30.0,
+      "isPublic": false,
+      "categoryId": 1003
+    },
+    {
+      "bookId": 4001,
+      "title": "Brimstone",
+      "author": "Callie Hart",
+      "price": 30.0,
+      "isPublic": true,
+      "categoryId": 1004
+    },
+    {
+      "bookId": 4002,
+      "title": "Katabasis",
+      "author": "R. F. Kuang",
+      "price": 32.0,
+      "isPublic": false,
+      "categoryId": 1004
+    },
+    {
+      "bookId": 4003,
+      "title": "Iron Flame",
+      "author": "Rebecca Yarros",
+      "price": 32.99,
+      "isPublic": true,
+      "categoryId": 1004
+    },
+    {
+      "bookId": 4004,
+      "title": "Alchemised",
+      "author": "SenLinYu",
+      "price": 32.0,
+      "isPublic": false,
+      "categoryId": 1004
+    },
+    {
+      "bookId": 5001,
+      "title": "The Secret of Secrets",
+      "author": "Dan Brown",
+      "price": 26.6,
+      "isPublic": true,
+      "categoryId": 1005
+    },
+    {
+      "bookId": 5002,
+      "title": "The Let Them Theory",
+      "author": "Robbins, Robbins",
+      "price": 24.99,
+      "isPublic": false,
+      "categoryId": 1005
+    },
+    {
+      "bookId": 5003,
+      "title": "Wild Card",
+      "author": "Elsie Silver",
+      "price": 18.99,
+      "isPublic": true,
+      "categoryId": 1005
+    },
+    {
+      "bookId": 5004,
+      "title": "Fearful",
+      "author": "Lauren Roberts",
+      "price": 12.74,
+      "isPublic": false,
+      "categoryId": 1005
+    },
+    {
+      "bookId": 5005,
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "price": 22.0,
+      "isPublic": false,
+      "categoryId": 1005
+    }
+  ]
+}

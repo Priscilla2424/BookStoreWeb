@@ -1,0 +1,154 @@
+/* Confirmation page layout and styling */
+
+#confirmation {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center horizontally */
+  padding: 32px 16px;
+  background: #f7f7f8;
+  min-height: calc(100vh - 160px);
+  box-sizing: border-box;
+}
+
+#confirmation > section {
+  width: 100%;
+  max-width: 900px; /* constrain width for readability */
+  margin-bottom: 20px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(20, 20, 30, 0.04);
+}
+
+#confirmation-summary h1 {
+  margin: 0 0 8px 0;
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+#confirmation-summary p {
+  margin: 6px 0;
+  text-align: center;
+  color: #333;
+}
+
+.confirmation-number {
+  display: inline-block;
+  background: linear-gradient(90deg, #fff7e6, #fff);
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-top: 8px;
+}
+
+#order-details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  table-layout: fixed; /* allow fixed column sizing so long product names can be truncated */
+}
+
+#order-details-table th,
+#order-details-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #efefef;
+  text-align: left;
+}
+
+/* Center the Quantity column (second column) */
+#order-details-table th:nth-child(2),
+#order-details-table td:nth-child(2) {
+  text-align: center;
+  width: 80px; /* keep column narrow and consistent */
+}
+
+/* Price column fixed width */
+#order-details-table th:last-child,
+#order-details-table td:last-child {
+  width: 150px;
+}
+
+/* Product column: truncate long titles with ellipsis */
+#order-details-table th:first-child,
+#order-details-table td:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#order-details-table th {
+  font-weight: 600;
+  color: #444;
+  background: #fafafa;
+}
+
+#order-details-table td:last-child,
+#order-details-table th:last-child {
+  text-align: right; /* price column */
+}
+
+#confirmation-order-details tr:last-child td {
+  border-bottom: none;
+}
+
+#customer-details h1 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+#customer-details ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+
+#customer-details div {
+  padding: 6px 0;
+  color: #333;
+}
+
+/* Emphasize total */
+#order-details-table strong {
+  font-size: 1.05rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+  #confirmation {
+    padding: 20px 12px;
+  }
+
+  #confirmation > section {
+    padding: 14px;
+    border-radius: 6px;
+  }
+
+  #confirmation-summary h1 {
+    font-size: 1.3rem;
+  }
+
+  #order-details-table th,
+  #order-details-table td {
+    padding: 8px 6px;
+    font-size: 0.95rem;
+  }
+}
+
+/* Use the primary highlight color for CTA buttons on the confirmation page */
+#confirmation .button.cta-button {
+  background: var(--primary-highlight-color);
+  color: #fff;
+  border: none;
+}
+
+#confirmation .button.cta-button:hover {
+  filter: brightness(1.03);
+}
+
+#confirmation .button.cta-button:active {
+  transform: translateY(1px);
+}

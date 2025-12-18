@@ -1,0 +1,178 @@
+.checkout-page {
+  padding: 0;
+}
+
+.checkout-page-body {
+  display: flex;
+  justify-content: center;
+  padding: 1em;
+  border-color: #999999;
+}
+
+.checkout-page form {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-page-form-and-details {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  width: 100%;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url("/site-images/checkoutImg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(16, 24, 40, 0.06);
+  border: 1px solid rgba(16, 24, 40, 0.04);
+}
+.checkout-page .cta-button {
+  background: var(--primary-highlight-color);
+  width: 400px;
+  display: block;
+  margin: 1rem auto 0;
+  padding: 0.6rem 0;
+}
+
+.checkout-page form > div {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  min-height: 3.2rem;
+  position: relative;
+}
+.checkout-page form > div .checkout-field-error {
+  position: absolute;
+  left: calc(32% + 0.75rem);
+  bottom: -0.7rem;
+  display: block;
+  text-align: left;
+}
+
+.checkout-page form > div > input,
+.checkout-page form > div > select {
+  background-color: #fff;
+  margin-left: 0;
+  color: #111;
+  border: 1px solid #d0d7de;
+  padding: 0.5rem 0.6rem;
+}
+
+.checkout-page form > div > label {
+  width: 32%;
+  text-align: right;
+  font-weight: 600;
+  color: #333;
+}
+
+.checkout-page form > .error {
+  color: red;
+  text-align: center;
+}
+
+.checkout-page form > button:disabled {
+  background-color: #666666;
+  color: #999999;
+  border-color: #999999;
+}
+
+.checkout-page .checkout-details {
+  margin-top: 0.5em;
+}
+
+.checkout-page .checkoutStatusBox {
+  margin: 1em;
+  padding: 1em;
+  text-align: center;
+}
+
+.checkout-field-error {
+  color: red;
+  text-align: center;
+  font-size: smaller;
+  margin-left: 1em;
+}
+
+.checkout-page .checkout-page-empty .button {
+  border: transparent;
+  background: var(--primary-highlight-color);
+  color: #fff;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+  box-sizing: border-box;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  font-weight: 700;
+  min-height: 40px;
+}
+.checkout-page .checkout-page-empty h1 {
+  padding: 1rem;
+}
+.checkout-page .checkout-page-body h1 {
+  padding-bottom: 1rem;
+}
+
+.exp-row > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.exp-row > div > select {
+  margin: 0.2rem;
+}
+
+.checkout-page-form-and-details .exp-row select {
+  background-color: #fff;
+  color: #111;
+  border: 1px solid #d0d7de;
+  padding: 0.5rem 0.6rem;
+  -webkit-appearance: menulist;
+  appearance: menulist;
+}
+
+.checkout-subtotal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1rem auto 0;
+  padding: 0.5rem 0.5rem;
+  border-radius: 10px;
+  background: rgba(238, 238, 237, 0.92);
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+  border: 1px solid rgba(16, 24, 40, 0.04);
+  max-width: 420px;
+  text-align: center;
+}
+
+.checkout-subtotal .subtotal-label {
+  font-size: 0.95rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.checkout-subtotal .subtotal-value {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--primary-highlight-color);
+  background: #ffffff;
+  padding: 0.25rem;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.checkout-subtotal .subtotal-subtext {
+  display: block;
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 6px;
+}

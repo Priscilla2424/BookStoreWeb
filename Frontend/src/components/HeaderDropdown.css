@@ -1,0 +1,95 @@
+.subnav {
+  width: 100%;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+.subnav-list {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem;
+  overflow-x: visible;
+}
+
+.subnav-list > li {
+  position: relative;
+  padding: 0 1rem;
+}
+
+.subnav-list > li + li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 1.5em;
+  background-color: #aaaaaa;
+}
+
+.subnav-link {
+  font-size: 1rem;
+  text-decoration: none;
+  padding: 0.8rem 0;
+  position: relative;
+  white-space: nowrap;
+}
+.subnav-link:link,
+.subnav-link:visited {
+  color: #111;
+}
+/* .subnav-link:hover,
+.subnav-link:focus {
+  text-decoration: underline;
+} */
+
+.subnav-link.best {
+  color: rgb(190, 82, 36);
+  font-weight: bold;
+}
+
+.subnav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0px;
+  height: 2px;
+  background: transparent;
+  transition: background 0.2s ease;
+}
+
+.subnav-link:hover::after {
+  background: var(--primary-color);
+}
+
+.subnav-list .dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 33px;
+  left: 0px;
+  background: white;
+  border: 1px solid gray;
+  padding: 0.5rem 0;
+  margin: 0;
+  min-width: 100px;
+  z-index: 100;
+}
+.subnav-list .dropdown-menu li a {
+  display: block;
+  padding: 0.1rem 0.75rem;
+  color: #111;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.subnav-list .dropdown-menu li a:hover {
+  color: var(--primary-color);
+}
+
+.subnav-list li.has-dropdown {
+  position: relative;
+}
+.subnav-list li.has-dropdown:hover .dropdown-menu {
+  display: block;
+}

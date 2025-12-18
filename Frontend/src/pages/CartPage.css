@@ -1,0 +1,47 @@
+/* Styles for Cart page layout */
+.cart-page {
+  /* keep page content readable and provide a small left gutter */
+  padding: 1rem 1.25rem;
+}
+
+.cart-page h1 {
+  /* center heading above the cart table (which is centered via margin:auto) */
+  display: block;
+  width: fit-content;
+  margin: 0 auto 1.5rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+@media (max-width: 480px) {
+  .cart-page h1 {
+    width: 100%;
+    text-align: left;
+    margin-left: 0;
+  }
+}
+
+.cart-page .cart-actions {
+  width: 50%;
+  margin: 0 auto 0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cart-page .cart-actions .actions-inner {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.cart-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  padding: 0 1rem 1.25rem 1rem;
+}
+.cart-actions .actions-inner {
+  display: flex;
+  gap: 0.75rem;
+}
